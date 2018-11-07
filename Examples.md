@@ -22,12 +22,14 @@ Example does only run every 2 minutes which means it will only apear 2 minutes a
 ## Center Map to GPS on move
 - [Download and import Profile Locus_Center_Map.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/Locus_Center_Map.prf.xml)
 - enable profile and apply your changes
+
 This is similar to the existing feature "center Map to GPS after 5s" but only if you are moving. It does check every 5 seconds but first check start after 2 minutes.
 - based on idea: http://help.locusmap.eu/topic/hold-map-center
 
 ## Locus Software display lock as replacement for android display lock
 - [Download and import Profile Locus_Screenlock_on_Display_Off.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/Locus_Screenlock_on_Display_Off.prf.xml)
 - enable profile and apply your changes
+
 If you disable android screen lock with Locus you would like to prevent unintentional touch events you need to enable locus screen lock. This Task does this for you if you turn your screen off.
 - based on idea: http://help.locusmap.eu/topic/auto-screen-lock-when-display-off
 

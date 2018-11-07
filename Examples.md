@@ -1,4 +1,4 @@
-I did create some example profiles and screen for common usecases
+I did create some example profiles and screen for common usecases. All examples are created with Locus Pro, you may need to adjust them to use other Locus Version. Some of the examples may rely on device specific features. Feel free to create an issue if you have trouble with any of them.
 
 ## Remaining elevation to target as dashboard overlay
 - [Download and import Scene LocusDashOverlay.scn](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/scenes/LocusDashOverlay.scn.xml)
@@ -22,9 +22,10 @@ For many of them I did already create a task but they need to be described befor
 - http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
 ### Center Map to GPS on move
 - state: prototype done
-- similar to the existing feature "center Map to GPS after 5s" but only if you are moving
-- http://help.locusmap.eu/topic/hold-map-center
+This is similar to the existing feature "center Map to GPS after 5s" but only if you are moving. It does check every 5 seconds but first check start after 2 minutes.
+- based on idea: http://help.locusmap.eu/topic/hold-map-center
 ### Locus Software display lock as replacement for android display lock
 - state: prototype done
-- needed if you disable android screen lock with Locus
-- http://help.locusmap.eu/topic/auto-screen-lock-when-display-off
+If you disable android screen lock with Locus you would like to prevent unintentional touch events you need to enable locus screen lock. This Task does this for you if you turn your screen off.
+- based on idea: http://help.locusmap.eu/topic/auto-screen-lock-when-display-off
+

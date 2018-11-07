@@ -1,31 +1,56 @@
+# Usage
+These are examples for a Tasker Plugin. More about it here: [Instructions](https://github.com/Falcosc/locus-addon-tasker/wiki/)
+
 I did create some example profiles and screen for common usecases. All examples are created with Locus Pro, you may need to adjust them to use other Locus Version. Some of the examples may rely on device specific features. Feel free to create an issue if you have trouble with any of them.
+
+## Tasker Import
+To import these examples you need to long click on the according Tasker tab. For example long click on Tasks to import a Task.
+![Image](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/screenshots/Taskimport.png)
+
+# Examples
 
 ## Remaining elevation to target as dashboard overlay
 - [Download and import Scene LocusDashOverlay.scn](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/scenes/LocusDashOverlay.scn.xml)
 - [Download and import Profile Remaining_Elevation_Overlay.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/Remaining_Elevation_Overlay.prf.xml)
 - configure scene to fit in your dashboard
+- enable profile and apply your changes
 
 Example does only run every 2 minutes which means it will only apear 2 minutes after you did open your dashboard.
 - based on idea: http://help.locusmap.eu/topic/elevation-to-target and http://help.locusmap.eu/topic/upcoming-elevation-gain
 - Usage recommendations: create an action for a hardware button in Tasker to open your dashboard and call the example after your dashboard button task got done.
 
+## Center Map to GPS on move
+- [Download and import Profile Locus_Center_Map.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/Locus_Center_Map.prf.xml)
+- enable profile and apply your changes
+This is similar to the existing feature "center Map to GPS after 5s" but only if you are moving. It does check every 5 seconds but first check start after 2 minutes.
+- based on idea: http://help.locusmap.eu/topic/hold-map-center
+
+## Locus Software display lock as replacement for android display lock
+- [Download and import Profile Locus_Screenlock_on_Display_Off.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/Locus_Screenlock_on_Display_Off.prf.xml)
+- enable profile and apply your changes
+If you disable android screen lock with Locus you would like to prevent unintentional touch events you need to enable locus screen lock. This Task does this for you if you turn your screen off.
+- based on idea: http://help.locusmap.eu/topic/auto-screen-lock-when-display-off
+
+## Open Navigation in Google Maps
+It's possible to send coordinates to other Apps, for example it's possible to start Google Maps Navigation.
+- Google Navigation to Locus Route End (only Working with active Routing)
+[Download and import Task GMaps_To_GuideTarget.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/GMaps_To_GuideTarget.tsk.xml)
+- Google Navigation to Locus Map Center (works allways)
+[Download and import Task GMaps_To_MapCenter.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/GMaps_To_MapCenter.tsk.xml)
+- enable external access on tasker preferences to be able to run Tasker Tasks with Locus
+![](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/screenshots/TaskerExternalAccess.png)
+- add the Addon Action "Run Task" to your Panel to execute it
+![](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/screenshots/RunTaskPanel.png)
+- based on idea: http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
+
 ## Planed example Tasks
 For many of them I did already create a task but they need to be described before I can share them.
 
-### Open Navigation Target in Google Maps
+### More posibilities to Open Navigation in Google Maps
 - state: not startet
 - Google Navigation to Locus Route Start (only Working with active Routing)
-- Google Navigation to Locus Route End (only Working with active Routing)
 - Google Navigation to Locus Point Detail (only Working at Point Detail Share menu)
-- Google Navigation to Locus Map Center (Works allways)
 - Google Navigation to Locus select Target Dialog (Works allways)
 - http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
-### Center Map to GPS on move
-- state: prototype done
-This is similar to the existing feature "center Map to GPS after 5s" but only if you are moving. It does check every 5 seconds but first check start after 2 minutes.
-- based on idea: http://help.locusmap.eu/topic/hold-map-center
-### Locus Software display lock as replacement for android display lock
-- state: prototype done
-If you disable android screen lock with Locus you would like to prevent unintentional touch events you need to enable locus screen lock. This Task does this for you if you turn your screen off.
-- based on idea: http://help.locusmap.eu/topic/auto-screen-lock-when-display-off
+
 

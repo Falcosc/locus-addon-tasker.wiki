@@ -6,7 +6,7 @@ I did create some example profiles and screen for common usecases
 - configure scene to fit in your dashboard
 
 Example does only run every 2 minutes which means it will only apear 2 minutes after you did open your dashboard.
-- based on idea: http://help.locusmap.eu/topic/elevation-to-target
+- based on idea: http://help.locusmap.eu/topic/elevation-to-target and http://help.locusmap.eu/topic/upcoming-elevation-gain
 - Usage recommendations: create an action for a hardware button in Tasker to open your dashboard and call the example after your dashboard button task got done.
 
 ## Planed example Tasks
@@ -14,6 +14,11 @@ For many of them I did already create a task but they need to be described befor
 
 ### Open Navigation Target in Google Maps
 - state: not startet
+- Google Navigation to Locus Route Start (only Working with active Routing)
+- Google Navigation to Locus Route End (only Working with active Routing)
+- Google Navigation to Locus Point Detail (only Working at Point Detail Share menu)
+- Google Navigation to Locus Map Center (Works allways)
+- Google Navigation to Locus select Target Dialog (Works allways)
 - http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
 ### Center Map to GPS on move
 - state: prototype done

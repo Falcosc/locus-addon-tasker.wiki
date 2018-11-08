@@ -43,6 +43,7 @@ It's possible to send coordinates to other Apps, for example it's possible to st
 ![](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/screenshots/TaskerExternalAccess.png)
 - add the Addon Action "Run Task" to your Panel to execute it
 ![](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/screenshots/RunTaskPanel.png)
+- usage recomondation: [[Add Task as icon on Locus panel|Custom-Task-Icon-at-Locus-Panel]]
 - based on idea: http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
 
 ## Planed example Tasks

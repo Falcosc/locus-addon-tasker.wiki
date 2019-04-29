@@ -46,6 +46,12 @@ It's possible to send coordinates to other Apps, for example it's possible to st
 - usage recomondation: [[Add Task as icon on Locus panel|Custom-Task-Icon-at-Locus-Panel]]
 - based on idea: http://help.locusmap.eu/topic/add-navigation-apps-link-to-menu
 
+## Start Navigation or Guiding in Locus Map
+Tasker can directly send intents to tasker. Here are 3 Examples:
+[Download Task GuideToPoint.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/GuideToPoint.tsk.xml)
+[Download Task NavigateToAddress.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/NavigateToAddress.tsk.xml)
+[Download Task NavigateToPoint.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/NavigateToPoint.tsk.xml)
+
 ## Planed example Tasks
 For many of them I did already create a task but they need to be described before I can share them.
 

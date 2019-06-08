@@ -60,6 +60,8 @@ To use it you need to import the following 3 files:
 - [Download Task GeotagFile.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/GeotagFile.tsk.xml)
 - [Download Task Improve_Geotag_Performance.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/Improve_Geotag_Performance.tsk.xml)
 
+Be careful, this example doesn't have any timezone adjustments you may get incorrect results if Locus timezone does not match your photo timestamp timezone. You could add adjustments to Task `GeotagFile`
+
 If you have many tracks you need to create a database index with Task `Improve_Geotag_Performance` which will increase you database file by 10% but makes timestamp requests 20 times faster.
 
 There are plenty of comments in these tasks to make it easier for you to understand where to adjust them for your requirements.

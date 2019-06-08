@@ -1,7 +1,7 @@
 # Usage
 These are examples for a Tasker Plugin. More about it here: [Instructions](https://github.com/Falcosc/locus-addon-tasker/wiki/)
 
-I did create some example profiles and screen for common usecases. All examples are created with Locus Pro, you may need to adjust them to use other Locus Version. Some of the examples may rely on device specific features. Feel free to create an issue if you have trouble with any of them.
+I did create some example profiles and screen for common usecases. All examples are created with Locus Pro, you may need to adjust them to use other Locus Version. Some examples may rely on device specific features. Feel free to create an issue if you have trouble with any of them.
 
 ## Tasker Import
 To import these examples you need to long click on the according Tasker tab. For example long click on Tasks to import a Task.
@@ -52,8 +52,22 @@ Tasker can directly send intents to Locus Map. Here are 3 examples:
 - [Download Task NavigateToAddress.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/NavigateToAddress.tsk.xml)
 - [Download Task NavigateToPoint.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/NavigateToPoint.tsk.xml)
 
+## Geotagging
+If you want to use Locus track database to geotag your photos you can access database file from Locus Maps main directory. I did create an example which does watch your photos folder for files which got modified during last 1 hour and geotag them if GPS coordinates are missing.
+It selects the nearest timestamp match and does notify an error if nearest match is over 1 hour away.
+To use it you need to import the following 3 files:
+- [Download Profile GeotagWatchFolder.prf](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/profiles/GeotagWatchFolder.prf.xml)
+- [Download Task GeotagFile.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/GeotagFile.tsk.xml)
+- [Download Task Improve_Geotag_Performance.tsk](https://raw.githubusercontent.com/Falcosc/locus-addon-tasker/master/examples/tasks/Improve_Geotag_Performance.tsk.xml)
+
+If you have many tracks you need to create a database index with Task `Improve_Geotag_Performance` which will increase you database file by 10% but makes timestamp requests 20 times faster.
+
+There are plenty of comments in these tasks to make it easier for you to understand where to adjust them for your requirements.
+If you want to put the watch folder on your SD card you may need to use the following folder:
+`/[anyexternalstorage]/Android/data/net.dinglisch.android.taskerm/files/`
+
 ## Planed example Tasks
-For many of them I did already create a task but they need to be described before I can share them.
+For many of them I did already create a task, but they need to be described before I can share them.
 
 ### More posibilities to Open Navigation in Google Maps
 - state: not startet

@@ -62,9 +62,10 @@ To use it you need to import the following 3 files:
 
 Be careful, this example doesn't have any timezone adjustments you may get incorrect results if Locus timezone does not match your photo timestamp timezone. You could add adjustments to Task `GeotagFile`
 
-If you have many tracks you need to create a database index with Task `Improve_Geotag_Performance` which will increase you database file by 10% but makes timestamp requests 20 times faster.
+If you have many tracks you need to create a database index with Task `Improve_Geotag_Performance` which will increase you database file by 10% but makes timestamp requests 20 times faster. If you have trouble with write permissions, try to activate one of the other example places for the work directory. You will find example work directories in the first steps of `Improve_Geotag_Performance`
 
 There are plenty of comments in these tasks to make it easier for you to understand where to adjust them for your requirements.
+This geotagging profile does use direct file access which is not possible on every android version.
 If you want to put the watch folder on your SD card you may need to use the following folder:
 `/[anyexternalstorage]/Android/data/net.dinglisch.android.taskerm/files/`
 
